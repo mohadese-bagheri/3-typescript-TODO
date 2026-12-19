@@ -7,11 +7,36 @@
 
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
+<body class="min-h-screen bg-slate-100 text-slate-800">
 
-    <main>
-        <h1>فهرست کارها</h1>
+    <main class="mx-auto max-w-xl px-4 py-10">
+        <h1 class="text-2xl font-bold">فهرست کارها</h1>
+        <p class="mt-2 text-sm text-slate-500">یک todo خیلی ساده برای یادگیری typescript</p>
+
+        <!-- فرم افزودن کارها -->
+         <form id="todo_form" class="flex gap-2 mt-6">
+            <input id="todo_input" autocomplete="off" placeholder="مثلا آب خوردن"
+            class="w-full rounded-2xl border border-slate-200 bg-white px-4 py-3
+            outline-none">
+            <button type="submit" class="bg-indigo-600 rounded-2xl 
+            px-5 py-3 text-white font-medium hover:bg-indigo-700">افزودن</button>
+         </form>
+
+         <!-- شمارنده -->
+          <p class="mt-4 text-sm text-slate-500">تعداد کارها:
+            <span id="todo_count">0</span>
+          </p>
+
+          <!-- لیست کارها -->
+           <ul id="todo_list" class="mt-4 space-y-3">
+            <li class="flex justify-content-between align-items-center gap-3
+            rounded-2xl border border-slate-200"></li>
+           </ul>
+
+           <!-- پیام وقتی لیست خالی هست -->
+            <p id="empty" class="mt-6 text-center text-sm text-slate-400">هنوز کاری اضافه نشده است.</p>
     </main>
     
+    <script src="./dist/app.js"></script>
 </body>
-</html>
+</html> 
